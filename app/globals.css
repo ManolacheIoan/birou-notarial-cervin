@@ -2412,3 +2412,14 @@ main:focus {
 .site-header__inner {
   max-width: 1400px;
 }
+
+/* Banda „site demonstrativ” de deasupra antetului */
+.demo-band {
+  background: #1f1a14;
+  color: #f6f1e7;
+  font-size: 12px;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-align: center;
+  padding: 6px 12px;
+}

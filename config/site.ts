@@ -12,19 +12,19 @@ export const site = {
   tagline: "acte autentice, explicate pe înțeles",
   shortDescription:
     "birou notarial pentru vânzări, donații, succesiuni, procuri, testamente și legalizări. Programări telefonic sau online.",
-  phone: "0371 284 937",
+  phone: "0236 XXX XXX",
   /** Format internațional pentru linkurile tel: */
-  phoneHref: "+40371284937",
-  email: "secretariat@notarcervin.ro",
+  phoneHref: "+40700000000",
+  email: "secretariat@exemplu.ro",
   area: "România",
   address: {
-    street: "Strada Teilor nr. 14, parter",
+    street: "Str. Exemplu nr. 14, parter",
     city: "Municipiul de reședință",
     note: "Intrare din curtea interioară, acces fără trepte.",
   },
   registration: {
-    authorization: "Autorizație de funcționare nr. 1847/2014",
-    taxId: "CIF 34 518 270",
+    authorization: "Autorizație de funcționare nr. [de completat]",
+    taxId: "CIF [de completat]",
   },
   /** Răspundem la mesaje în (zile lucrătoare). */
   responseTime: "o zi lucrătoare",

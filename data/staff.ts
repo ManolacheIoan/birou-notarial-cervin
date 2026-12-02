@@ -17,7 +17,7 @@ export type StaffMember = {
 export const staff: StaffMember[] = [
   {
     id: "notar",
-    name: "Victoria Arsene",
+    name: "Notar public [exemplu]",
     role: "Notar public",
     bio: "Coordonează biroul și semnează actele autentice. Are obiceiul de a citi cu voce tare fiecare contract, înainte de semnare.",
     specialties: ["Vânzări și ipoteci", "Succesiuni", "Testamente"],
@@ -26,7 +26,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "notar-asociat",
-    name: "Mihai Stoenescu",
+    name: "Notar public asociat [exemplu]",
     role: "Notar public asociat",
     bio: "Preia dosarele de succesiune și actele pentru firme. Răspunde la întrebările care încep cu „dar dacă…”.",
     specialties: ["Dezbateri succesorale", "Acte pentru firme", "Partaje"],
@@ -35,7 +35,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "secretariat",
-    name: "Corina Matei",
+    name: "Secretar [exemplu]",
     role: "Secretar și programări",
     bio: "Prima voce pe care o auziți la telefon. Vă spune ce acte să aduceți și când este cel mai liniștit la birou.",
     specialties: ["Programări", "Liste de documente", "Legalizări"],
@@ -43,7 +43,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "referent-cf",
-    name: "Radu Ilie",
+    name: "Referent carte funciară [exemplu]",
     role: "Referent, carte funciară",
     bio: "Se ocupă de extrasele de carte funciară și de înscrierea actelor după semnare.",
     specialties: ["Carte funciară", "Documentație cadastrală", "Arhivă"],
@@ -51,7 +51,7 @@ export const staff: StaffMember[] = [
   },
   {
     id: "referent-redactare",
-    name: "Simona Toma",
+    name: "Referent redactare [exemplu]",
     role: "Referent, redactare acte",
     bio: "Pregătește proiectele de contract și verifică, rând cu rând, datele din acte.",
     specialties: ["Redactare", "Procuri și declarații", "Contracte auto"],
