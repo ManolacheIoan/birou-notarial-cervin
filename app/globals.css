@@ -939,7 +939,11 @@ main:focus {
    ========================================================================== */
 
 .hero {
-  padding: 28px 0 24px;
+  padding: 28px 0 0;
+}
+/* Același spațiu deasupra și dedesubtul hero-ului */
+.hero + .section {
+  padding-top: 19px; /* 28px minus spațiul de deasupra textului „Servicii notariale” */
 }
 .hero__inner {
   display: grid;
@@ -984,7 +988,10 @@ main:focus {
 }
 @media (min-width: 900px) {
   .hero {
-    padding: 48px 0 32px;
+    padding: 48px 0 0;
+  }
+  .hero + .section {
+    padding-top: 39px;
   }
   .hero__inner {
     grid-template-columns: 1.05fr 1fr;
